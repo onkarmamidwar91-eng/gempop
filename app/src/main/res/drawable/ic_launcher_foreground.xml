@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer jewel facet -->
+    <path
+        android:fillColor="#FF3B6B"
+        android:pathData="M54,22L79,40L71,78L37,78L29,40Z" />
+    <!-- Top highlight facet -->
+    <path
+        android:fillColor="#FF7BA1"
+        android:pathData="M54,22L79,40L54,48L29,40Z" />
+    <!-- Center glowing prism -->
+    <path
+        android:fillColor="#FFD447"
+        android:pathData="M54,37L66,49L54,70L42,49Z" />
+    <!-- Specular sparkle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,42L58,49L54,56L50,49Z" />
+</vector>

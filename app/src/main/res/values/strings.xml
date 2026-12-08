@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Gem Pop</string>
+    <string name="tagline">Match, Sparkle, Conquer!</string>
+    <string name="daily_reminder_title">Your Gem Pop Daily Reward Awaits!</string>
+    <string name="daily_reminder_body">Claim your free coins, daily booster, and keep your streak alive.</string>
+</resources>
